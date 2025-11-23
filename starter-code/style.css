@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 375px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+}
+
+.images {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.meet {
+  position: relative; /* needed for positioning the circles */
+  padding-left: 20px; /* space for the circles */
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* Top circle */
+.meet::before {
+  content: "";
+  position: absolute;
+  right: 230px;
+  bottom: 10px;             /* top circle */
+  width: 10px;
+  height: 10px;
+  background: red;
+  border-radius: 50%;
+}
+
+/* Bottom circle */
+.meet::after {
+  content: "";
+  position: absolute;
+  right: 220px;       /* bottom circle */
+  width: 10px;
+  height: 10px;
+  background: green;
+  border-radius: 50%;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.buttons button:first-of-type {
+  background-color: teal;
+  padding: 16px 40px;
+  border-radius: 29px;
+}
+
+.buttons button:nth-of-type(2) {
+  background-color: purple;
+  padding: 16px 40px;
+  border-radius: 29px;
+  margin-bottom: 2em;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 10px;
+}
+
+.photos img {
+  width: 147.5px;
+  height: 147.5px;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 374px;
+  background-image: url("../starter-code/assets/mobile/image-footer.jpg");
+  background-position: center;
+  background-size: cover;
+  color: white;
+  padding: 2em;
+ background-color: aqua;
+  background-blend-mode: multiply;
+  opacity: .4;
+}
+
+.footer-btn {
+  background-color: purple;
+  padding: 16px 40px;
+  border-radius: 29px;
+}
+
+@media (min-width: 600px) {
+  .buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+  .photos {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr;
+  }
+
+  
+}
